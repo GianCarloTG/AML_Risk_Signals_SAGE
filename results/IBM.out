@@ -1,0 +1,161 @@
+=== I have 16 CPUs available to me.
+lgbm
+----------------------------------------------------------------------------------
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Info] Number of positive: 3946, number of negative: 2915394
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.139043 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 18746
+[LightGBM] [Info] Number of data points in the train set: 2919340, number of used features: 97
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.001352 -> initscore=-6.605058
+[LightGBM] [Info] Start training from score -6.605058
+PMML Model saved to path /vast.mnt/home/20242222/thesis_spark/data/3_models/aml-hi-small_model.pmml
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+----------------------------------------------------------------------------------
+HI-small: 
+
+F-Beta:  0.5975820379965457
+precision:  0.7654867256637168
+recall:  0.49008498583569404
+F1:  0.5975820379965459
+F1 macro:  0.7985512960480412
+gini:  0.48986681180142266
+auc_pr:  0.3758934443678603
+auc 0.7449334059007113
+time: 22.387340545654297
+----------------------------------------------------------------------------------
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Info] Number of positive: 2646, number of negative: 3920982
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.178610 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 18765
+[LightGBM] [Info] Number of data points in the train set: 3923628, number of used features: 94
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.000674 -> initscore=-7.301048
+[LightGBM] [Info] Start training from score -7.301048
+PMML Model saved to path /vast.mnt/home/20242222/thesis_spark/data/3_models/aml-hi-small_model.pmml
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+----------------------------------------------------------------------------------
+LI-small: 
+
+F-Beta:  0.25059101654846333
+precision:  0.6973684210526315
+recall:  0.15273775216138327
+F1:  0.25059101654846333
+F1 macro:  0.6251338534180586
+gini:  0.15269082358565522
+auc_pr:  0.10711393026725582
+auc 0.5763454117928276
+time: 30.16157102584839
+----------------------------------------------------------------------------------
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Info] Number of positive: 27401, number of negative: 19174181
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 1.056428 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 19028
+[LightGBM] [Info] Number of data points in the train set: 19201582, number of used features: 96
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.001427 -> initscore=-6.550740
+[LightGBM] [Info] Start training from score -6.550740
+PMML Model saved to path /vast.mnt/home/20242222/thesis_spark/data/3_models/aml-hi-small_model.pmml
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+----------------------------------------------------------------------------------
+HI-Medium: 
+
+F-Beta:  0.6003146476774033
+precision:  0.699266975308642
+recall:  0.5258958363557232
+F1:  0.6003146476774034
+F1 macro:  0.7999056217076028
+gini:  0.5255706044741533
+auc_pr:  0.36842236798509204
+auc 0.7627853022370766
+time: 146.99707984924316
+----------------------------------------------------------------------------------
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Info] Number of positive: 12229, number of negative: 18816473
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 1.742819 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 18988
+[LightGBM] [Info] Number of data points in the train set: 18828702, number of used features: 94
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.000649 -> initscore=-7.338678
+[LightGBM] [Info] Start training from score -7.338678
+PMML Model saved to path /vast.mnt/home/20242222/thesis_spark/data/3_models/aml-hi-small_model.pmml
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+[LightGBM] [Warning] lambda_l2 is set=81.93169246795033, reg_lambda=0.0 will be ignored. Current value: lambda_l2=81.93169246795033
+[LightGBM] [Warning] boosting is set=gbdt, boosting_type=gbdt will be ignored. Current value: boosting=gbdt
+[LightGBM] [Warning] lambda_l1 is set=0.4902016501409548, reg_alpha=0.0 will be ignored. Current value: lambda_l1=0.4902016501409548
+----------------------------------------------------------------------------------
+HI-Medium: 
+
+F-Beta:  0.24566160520607375
+precision:  0.6462196861626248
+recall:  0.15165718111817877
+F1:  0.24566160520607375
+F1 macro:  0.6226829915665362
+gini:  0.15160446214791645
+auc_pr:  0.09854218300040173
+auc 0.5758022310739582
+time: 147.99150395393372
+
+
+==============
+JOB STATISTICS
+==============
+
+JobID             State     AveRSS     MaxRSS 
+------------ ---------- ---------- ---------- 
+3400952       COMPLETED                       
+3400952.bat+  COMPLETED 113781252K 113781252K 
+3400952.ext+  COMPLETED          0          0 
+
+Job ID: 3400952
+Cluster: umbrella
+User/Group: 20242222/umbrella
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 16
+CPU Utilized: 01:04:43
+CPU Efficiency: 52.08% of 02:04:16 core-walltime
+Job Wall-clock time: 00:07:46
+Memory Utilized: 108.51 GB
+Memory Efficiency: 42.39% of 256.00 GB
